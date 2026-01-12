@@ -1,0 +1,130 @@
+[24-Oct-2025 06:39:09 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`db_login`.`test_drives`, CONSTRAINT `test_drives_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`)) in C:\laragon\www\kenzie_kp\admin_users.php:17
+Stack trace:
+#0 C:\laragon\www\kenzie_kp\admin_users.php(17): mysqli_query(Object(mysqli), 'DELETE FROM use...')
+#1 {main}
+  thrown in C:\laragon\www\kenzie_kp\admin_users.php on line 17
+[24-Oct-2025 06:39:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`db_login`.`test_drives`, CONSTRAINT `test_drives_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`)) in C:\laragon\www\kenzie_kp\admin_users.php:17
+Stack trace:
+#0 C:\laragon\www\kenzie_kp\admin_users.php(17): mysqli_query(Object(mysqli), 'DELETE FROM use...')
+#1 {main}
+  thrown in C:\laragon\www\kenzie_kp\admin_users.php on line 17
+[24-Oct-2025 06:39:58 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`db_login`.`test_drives`, CONSTRAINT `test_drives_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`)) in C:\laragon\www\kenzie_kp\admin_users.php:17
+Stack trace:
+#0 C:\laragon\www\kenzie_kp\admin_users.php(17): mysqli_query(Object(mysqli), 'DELETE FROM use...')
+#1 {main}
+  thrown in C:\laragon\www\kenzie_kp\admin_users.php on line 17
+[24-Oct-2025 06:40:11 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`db_login`.`test_drives`, CONSTRAINT `test_drives_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`)) in C:\laragon\www\kenzie_kp\admin_users.php:17
+Stack trace:
+#0 C:\laragon\www\kenzie_kp\admin_users.php(17): mysqli_query(Object(mysqli), 'DELETE FROM use...')
+#1 {main}
+  thrown in C:\laragon\www\kenzie_kp\admin_users.php on line 17
+[24-Oct-2025 06:44:35 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`db_login`.`test_drives`, CONSTRAINT `test_drives_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`)) in C:\laragon\www\kenzie_kp\admin_users.php:17
+Stack trace:
+#0 C:\laragon\www\kenzie_kp\admin_users.php(17): mysqli_query(Object(mysqli), 'DELETE FROM use...')
+#1 {main}
+  thrown in C:\laragon\www\kenzie_kp\admin_users.php on line 17
+[24-Oct-2025 06:48:46 UTC] User ID column exists: YES
+[24-Oct-2025 06:48:46 UTC] Final query: SELECT * FROM messages 
+                              WHERE user_id = 4 OR email = 'kenzie@gmail.com' 
+                              ORDER BY created_at DESC
+[24-Oct-2025 06:48:46 UTC] Fetched 1 messages
+[29-Oct-2025 04:26:59 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`db_login`.`test_drives`, CONSTRAINT `test_drives_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`)) in C:\laragon\www\kenzie_kp\admin_users.php:17
+Stack trace:
+#0 C:\laragon\www\kenzie_kp\admin_users.php(17): mysqli_query(Object(mysqli), 'DELETE FROM use...')
+#1 {main}
+  thrown in C:\laragon\www\kenzie_kp\admin_users.php on line 17
+[29-Oct-2025 04:27:09 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`db_login`.`test_drives`, CONSTRAINT `test_drives_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`)) in C:\laragon\www\kenzie_kp\admin_users.php:17
+Stack trace:
+#0 C:\laragon\www\kenzie_kp\admin_users.php(17): mysqli_query(Object(mysqli), 'DELETE FROM use...')
+#1 {main}
+  thrown in C:\laragon\www\kenzie_kp\admin_users.php on line 17
+[29-Oct-2025 04:27:20 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`db_login`.`test_drives`, CONSTRAINT `test_drives_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`)) in C:\laragon\www\kenzie_kp\admin_users.php:17
+Stack trace:
+#0 C:\laragon\www\kenzie_kp\admin_users.php(17): mysqli_query(Object(mysqli), 'DELETE FROM use...')
+#1 {main}
+  thrown in C:\laragon\www\kenzie_kp\admin_users.php on line 17
+[29-Oct-2025 04:28:30 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`db_login`.`test_drives`, CONSTRAINT `test_drives_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`)) in C:\laragon\www\kenzie_kp\admin_users.php:17
+Stack trace:
+#0 C:\laragon\www\kenzie_kp\admin_users.php(17): mysqli_query(Object(mysqli), 'DELETE FROM use...')
+#1 {main}
+  thrown in C:\laragon\www\kenzie_kp\admin_users.php on line 17
+[29-Oct-2025 04:28:52 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`db_login`.`test_drives`, CONSTRAINT `test_drives_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`)) in C:\laragon\www\kenzie_kp\admin_users.php:17
+Stack trace:
+#0 C:\laragon\www\kenzie_kp\admin_users.php(17): mysqli_query(Object(mysqli), 'DELETE FROM use...')
+#1 {main}
+  thrown in C:\laragon\www\kenzie_kp\admin_users.php on line 17
+[29-Oct-2025 04:29:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`db_login`.`test_drives`, CONSTRAINT `test_drives_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`)) in C:\laragon\www\kenzie_kp\admin_users.php:17
+Stack trace:
+#0 C:\laragon\www\kenzie_kp\admin_users.php(17): mysqli_query(Object(mysqli), 'DELETE FROM use...')
+#1 {main}
+  thrown in C:\laragon\www\kenzie_kp\admin_users.php on line 17
+[29-Oct-2025 04:31:33 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`db_login`.`test_drives`, CONSTRAINT `test_drives_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`)) in C:\laragon\www\kenzie_kp\admin_users.php:17
+Stack trace:
+#0 C:\laragon\www\kenzie_kp\admin_users.php(17): mysqli_query(Object(mysqli), 'DELETE FROM use...')
+#1 {main}
+  thrown in C:\laragon\www\kenzie_kp\admin_users.php on line 17
+[29-Oct-2025 05:02:14 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`db_login`.`test_drives`, CONSTRAINT `test_drives_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`)) in C:\laragon\www\kenzie_kp\admin_users.php:17
+Stack trace:
+#0 C:\laragon\www\kenzie_kp\admin_users.php(17): mysqli_query(Object(mysqli), 'DELETE FROM use...')
+#1 {main}
+  thrown in C:\laragon\www\kenzie_kp\admin_users.php on line 17
+[29-Oct-2025 05:02:22 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`db_login`.`test_drives`, CONSTRAINT `test_drives_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`)) in C:\laragon\www\kenzie_kp\admin_users.php:17
+Stack trace:
+#0 C:\laragon\www\kenzie_kp\admin_users.php(17): mysqli_query(Object(mysqli), 'DELETE FROM use...')
+#1 {main}
+  thrown in C:\laragon\www\kenzie_kp\admin_users.php on line 17
+[29-Oct-2025 05:02:33 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`db_login`.`test_drives`, CONSTRAINT `test_drives_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`)) in C:\laragon\www\kenzie_kp\admin_users.php:17
+Stack trace:
+#0 C:\laragon\www\kenzie_kp\admin_users.php(17): mysqli_query(Object(mysqli), 'DELETE FROM use...')
+#1 {main}
+  thrown in C:\laragon\www\kenzie_kp\admin_users.php on line 17
+[29-Oct-2025 05:03:02 UTC] User ID column exists: YES
+[29-Oct-2025 05:03:02 UTC] Final query: SELECT * FROM messages 
+                              WHERE user_id = 5 OR email = 'KENNZIE@GMAIL.COM' 
+                              ORDER BY created_at DESC
+[29-Oct-2025 05:03:02 UTC] Fetched 0 messages
+[06-Nov-2025 04:23:39 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`db_login`.`test_drives`, CONSTRAINT `test_drives_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`)) in C:\laragon\www\kenzie_kp\admin_users.php:17
+Stack trace:
+#0 C:\laragon\www\kenzie_kp\admin_users.php(17): mysqli_query(Object(mysqli), 'DELETE FROM use...')
+#1 {main}
+  thrown in C:\laragon\www\kenzie_kp\admin_users.php on line 17
+[12-Nov-2025 06:31:57 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`db_login`.`test_drives`, CONSTRAINT `test_drives_ibfk_2` FOREIGN KEY (`car_id`) REFERENCES `cars` (`id`)) in C:\laragon\www\kenzie_kp\admin_cars.php:100
+Stack trace:
+#0 C:\laragon\www\kenzie_kp\admin_cars.php(100): mysqli_query(Object(mysqli), 'DELETE FROM car...')
+#1 {main}
+  thrown in C:\laragon\www\kenzie_kp\admin_cars.php on line 100
+[12-Nov-2025 06:32:06 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`db_login`.`test_drives`, CONSTRAINT `test_drives_ibfk_2` FOREIGN KEY (`car_id`) REFERENCES `cars` (`id`)) in C:\laragon\www\kenzie_kp\admin_cars.php:100
+Stack trace:
+#0 C:\laragon\www\kenzie_kp\admin_cars.php(100): mysqli_query(Object(mysqli), 'DELETE FROM car...')
+#1 {main}
+  thrown in C:\laragon\www\kenzie_kp\admin_cars.php on line 100
+[12-Nov-2025 06:32:22 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`db_login`.`test_drives`, CONSTRAINT `test_drives_ibfk_2` FOREIGN KEY (`car_id`) REFERENCES `cars` (`id`)) in C:\laragon\www\kenzie_kp\admin_cars.php:100
+Stack trace:
+#0 C:\laragon\www\kenzie_kp\admin_cars.php(100): mysqli_query(Object(mysqli), 'DELETE FROM car...')
+#1 {main}
+  thrown in C:\laragon\www\kenzie_kp\admin_cars.php on line 100
+[12-Nov-2025 06:32:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`db_login`.`test_drives`, CONSTRAINT `test_drives_ibfk_2` FOREIGN KEY (`car_id`) REFERENCES `cars` (`id`)) in C:\laragon\www\kenzie_kp\admin_cars.php:100
+Stack trace:
+#0 C:\laragon\www\kenzie_kp\admin_cars.php(100): mysqli_query(Object(mysqli), 'DELETE FROM car...')
+#1 {main}
+  thrown in C:\laragon\www\kenzie_kp\admin_cars.php on line 100
+[12-Nov-2025 06:32:49 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`db_login`.`test_drives`, CONSTRAINT `test_drives_ibfk_2` FOREIGN KEY (`car_id`) REFERENCES `cars` (`id`)) in C:\laragon\www\kenzie_kp\admin_cars.php:100
+Stack trace:
+#0 C:\laragon\www\kenzie_kp\admin_cars.php(100): mysqli_query(Object(mysqli), 'DELETE FROM car...')
+#1 {main}
+  thrown in C:\laragon\www\kenzie_kp\admin_cars.php on line 100
+[12-Nov-2025 06:33:09 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`db_login`.`test_drives`, CONSTRAINT `test_drives_ibfk_2` FOREIGN KEY (`car_id`) REFERENCES `cars` (`id`)) in C:\laragon\www\kenzie_kp\admin_cars.php:100
+Stack trace:
+#0 C:\laragon\www\kenzie_kp\admin_cars.php(100): mysqli_query(Object(mysqli), 'DELETE FROM car...')
+#1 {main}
+  thrown in C:\laragon\www\kenzie_kp\admin_cars.php on line 100
+[12-Nov-2025 07:32:33 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Out of range value for column 'price' at row 1 in C:\laragon\www\kenzie_kp\admin_cars.php:64
+Stack trace:
+#0 C:\laragon\www\kenzie_kp\admin_cars.php(64): mysqli_query(Object(mysqli), 'INSERT INTO car...')
+#1 {main}
+  thrown in C:\laragon\www\kenzie_kp\admin_cars.php on line 64
+[19-Nov-2025 14:36:59 UTC] User ID column exists: YES
+[19-Nov-2025 14:36:59 UTC] Final query: SELECT * FROM messages 
+                              WHERE user_id = 12 OR email = 'kenxi@gmail.com' 
+                              ORDER BY created_at DESC
+[19-Nov-2025 14:36:59 UTC] Fetched 0 messages

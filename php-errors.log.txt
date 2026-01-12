@@ -1,0 +1,318 @@
+[22-Oct-2025 13:25:28 UTC] PHP Fatal error:  Cannot redeclare sanitize_input() (previously declared in C:\laragon\www\Kp_Kenzie\config.php:24) in C:\laragon\www\Kp_Kenzie\config.php on line 24
+[22-Oct-2025 13:32:00 UTC] PHP Fatal error:  Cannot redeclare sanitize_input() (previously declared in C:\laragon\www\Kp_Kenzie\config.php:24) in C:\laragon\www\Kp_Kenzie\config.php on line 24
+[22-Oct-2025 13:33:32 UTC] PHP Fatal error:  Cannot redeclare sanitize_input() (previously declared in C:\laragon\www\Kp_Kenzie\config.php:24) in C:\laragon\www\Kp_Kenzie\config.php on line 24
+[22-Oct-2025 13:56:38 UTC] PHP Warning:  include(user_header.php): Failed to open stream: No such file or directory in C:\laragon\www\Kp_Kenzie\gallery.php on line 31
+[22-Oct-2025 13:56:38 UTC] PHP Warning:  include(): Failed opening 'user_header.php' for inclusion (include_path='.;C:/laragon/etc/php/pear') in C:\laragon\www\Kp_Kenzie\gallery.php on line 31
+[22-Oct-2025 15:57:22 UTC] PHP Warning:  include(user_header.php): Failed to open stream: No such file or directory in C:\laragon\www\Kp_Kenzie\gallery.php on line 31
+[22-Oct-2025 15:57:22 UTC] PHP Warning:  include(): Failed opening 'user_header.php' for inclusion (include_path='.;C:/laragon/etc/php/pear') in C:\laragon\www\Kp_Kenzie\gallery.php on line 31
+[22-Oct-2025 15:57:37 UTC] PHP Warning:  include(user_header.php): Failed to open stream: No such file or directory in C:\laragon\www\Kp_Kenzie\gallery.php on line 31
+[22-Oct-2025 15:57:37 UTC] PHP Warning:  include(): Failed opening 'user_header.php' for inclusion (include_path='.;C:/laragon/etc/php/pear') in C:\laragon\www\Kp_Kenzie\gallery.php on line 31
+[22-Oct-2025 16:14:21 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'user_id' in 'where clause' in C:\laragon\www\Kp_Kenzie\messages.php:36
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\messages.php(36): mysqli_query(Object(mysqli), 'SELECT * FROM m...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\messages.php on line 36
+[22-Oct-2025 16:14:23 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'user_id' in 'where clause' in C:\laragon\www\Kp_Kenzie\messages.php:36
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\messages.php(36): mysqli_query(Object(mysqli), 'SELECT * FROM m...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\messages.php on line 36
+[22-Oct-2025 16:15:15 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'user_id' in 'where clause' in C:\laragon\www\Kp_Kenzie\messages.php:36
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\messages.php(36): mysqli_query(Object(mysqli), 'SELECT * FROM m...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\messages.php on line 36
+[22-Oct-2025 16:15:18 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'user_id' in 'where clause' in C:\laragon\www\Kp_Kenzie\messages.php:36
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\messages.php(36): mysqli_query(Object(mysqli), 'SELECT * FROM m...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\messages.php on line 36
+[22-Oct-2025 16:15:35 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'm.user_id' in 'on clause' in C:\laragon\www\Kp_Kenzie\admin_messages.php:60
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\admin_messages.php(60): mysqli_query(Object(mysqli), 'SELECT m.*, u.u...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\admin_messages.php on line 60
+[22-Oct-2025 16:16:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'm.user_id' in 'on clause' in C:\laragon\www\Kp_Kenzie\admin_messages.php:60
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\admin_messages.php(60): mysqli_query(Object(mysqli), 'SELECT m.*, u.u...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\admin_messages.php on line 60
+[22-Oct-2025 16:17:02 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'user_id' in 'where clause' in C:\laragon\www\Kp_Kenzie\messages.php:36
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\messages.php(36): mysqli_query(Object(mysqli), 'SELECT * FROM m...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\messages.php on line 36
+[22-Oct-2025 16:25:12 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'user_id' in 'where clause' in C:\laragon\www\Kp_Kenzie\messages.php:13
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\messages.php(13): mysqli_query(Object(mysqli), 'SELECT * FROM m...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\messages.php on line 13
+[22-Oct-2025 16:25:12 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'user_id' in 'where clause' in C:\laragon\www\Kp_Kenzie\messages.php:13
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\messages.php(13): mysqli_query(Object(mysqli), 'SELECT * FROM m...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\messages.php on line 13
+[22-Oct-2025 16:25:15 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'user_id' in 'where clause' in C:\laragon\www\Kp_Kenzie\messages.php:13
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\messages.php(13): mysqli_query(Object(mysqli), 'SELECT * FROM m...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\messages.php on line 13
+[22-Oct-2025 16:26:10 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'user_id' in 'where clause' in C:\laragon\www\Kp_Kenzie\messages.php:13
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\messages.php(13): mysqli_query(Object(mysqli), 'SELECT * FROM m...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\messages.php on line 13
+[22-Oct-2025 16:26:12 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'user_id' in 'where clause' in C:\laragon\www\Kp_Kenzie\messages.php:13
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\messages.php(13): mysqli_query(Object(mysqli), 'SELECT * FROM m...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\messages.php on line 13
+[22-Oct-2025 16:26:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'user_id' in 'where clause' in C:\laragon\www\Kp_Kenzie\messages.php:13
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\messages.php(13): mysqli_query(Object(mysqli), 'SELECT * FROM m...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\messages.php on line 13
+[22-Oct-2025 16:38:27 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'user_id' in 'where clause' in C:\laragon\www\Kp_Kenzie\messages.php:24
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\messages.php(24): mysqli_query(Object(mysqli), 'SELECT * FROM m...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\messages.php on line 24
+[22-Oct-2025 16:42:24 UTC] User email: ditzzya10@gmail.com
+[22-Oct-2025 16:42:24 UTC] Query: SELECT * FROM messages 
+                      WHERE user_id = 2 OR email = 'ditzzya10@gmail.com' 
+                      ORDER BY created_at DESC
+[22-Oct-2025 16:42:24 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'user_id' in 'where clause' in C:\laragon\www\Kp_Kenzie\messages.php:42
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\messages.php(42): mysqli_query(Object(mysqli), 'SELECT * FROM m...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\messages.php on line 42
+[22-Oct-2025 16:42:24 UTC] User email: ditzzya10@gmail.com
+[22-Oct-2025 16:42:24 UTC] Query: SELECT * FROM messages 
+                      WHERE user_id = 2 OR email = 'ditzzya10@gmail.com' 
+                      ORDER BY created_at DESC
+[22-Oct-2025 16:42:24 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'user_id' in 'where clause' in C:\laragon\www\Kp_Kenzie\messages.php:42
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\messages.php(42): mysqli_query(Object(mysqli), 'SELECT * FROM m...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\messages.php on line 42
+[22-Oct-2025 16:42:27 UTC] User email: ditzzya10@gmail.com
+[22-Oct-2025 16:42:27 UTC] Query: SELECT * FROM messages 
+                      WHERE user_id = 2 OR email = 'ditzzya10@gmail.com' 
+                      ORDER BY created_at DESC
+[22-Oct-2025 16:42:27 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'user_id' in 'where clause' in C:\laragon\www\Kp_Kenzie\messages.php:42
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\messages.php(42): mysqli_query(Object(mysqli), 'SELECT * FROM m...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\messages.php on line 42
+[22-Oct-2025 16:43:06 UTC] Fetching messages from database
+[22-Oct-2025 16:43:06 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'm.user_id' in 'on clause' in C:\laragon\www\Kp_Kenzie\admin_messages.php:95
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\admin_messages.php(95): mysqli_query(Object(mysqli), 'SELECT m.*, u.u...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\admin_messages.php on line 95
+[22-Oct-2025 16:47:35 UTC] Fetching messages from database
+[22-Oct-2025 16:47:35 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'm.user_id' in 'on clause' in C:\laragon\www\Kp_Kenzie\admin_messages.php:95
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\admin_messages.php(95): mysqli_query(Object(mysqli), 'SELECT m.*, u.u...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\admin_messages.php on line 95
+[22-Oct-2025 16:47:35 UTC] Fetching messages from database
+[22-Oct-2025 16:47:35 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'm.user_id' in 'on clause' in C:\laragon\www\Kp_Kenzie\admin_messages.php:95
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\admin_messages.php(95): mysqli_query(Object(mysqli), 'SELECT m.*, u.u...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\admin_messages.php on line 95
+[22-Oct-2025 16:47:36 UTC] Fetching messages from database
+[22-Oct-2025 16:47:36 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'm.user_id' in 'on clause' in C:\laragon\www\Kp_Kenzie\admin_messages.php:95
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\admin_messages.php(95): mysqli_query(Object(mysqli), 'SELECT m.*, u.u...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\admin_messages.php on line 95
+[22-Oct-2025 16:47:36 UTC] Fetching messages from database
+[22-Oct-2025 16:47:36 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'm.user_id' in 'on clause' in C:\laragon\www\Kp_Kenzie\admin_messages.php:95
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\admin_messages.php(95): mysqli_query(Object(mysqli), 'SELECT m.*, u.u...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\admin_messages.php on line 95
+[22-Oct-2025 16:47:36 UTC] Fetching messages from database
+[22-Oct-2025 16:47:36 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'm.user_id' in 'on clause' in C:\laragon\www\Kp_Kenzie\admin_messages.php:95
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\admin_messages.php(95): mysqli_query(Object(mysqli), 'SELECT m.*, u.u...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\admin_messages.php on line 95
+[22-Oct-2025 16:47:44 UTC] User ID column exists: NO
+[22-Oct-2025 16:47:44 UTC] Final query: SELECT * FROM messages 
+                              WHERE email = 'hansamumap@gmail.com' 
+                              ORDER BY created_at DESC
+[22-Oct-2025 16:47:44 UTC] Fetched 0 messages
+[22-Oct-2025 16:48:01 UTC] Fetching messages from database
+[22-Oct-2025 16:48:01 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'm.user_id' in 'on clause' in C:\laragon\www\Kp_Kenzie\admin_messages.php:95
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\admin_messages.php(95): mysqli_query(Object(mysqli), 'SELECT m.*, u.u...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\admin_messages.php on line 95
+[22-Oct-2025 16:52:11 UTC] Fetching messages from database
+[22-Oct-2025 16:52:11 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'm.user_id' in 'on clause' in C:\laragon\www\Kp_Kenzie\admin_messages.php:95
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\admin_messages.php(95): mysqli_query(Object(mysqli), 'SELECT m.*, u.u...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\admin_messages.php on line 95
+[22-Oct-2025 16:52:23 UTC] Fetching messages from database
+[22-Oct-2025 16:52:23 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'm.user_id' in 'on clause' in C:\laragon\www\Kp_Kenzie\admin_messages.php:95
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\admin_messages.php(95): mysqli_query(Object(mysqli), 'SELECT m.*, u.u...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\admin_messages.php on line 95
+[22-Oct-2025 21:53:15 UTC] Fetching messages from database
+[22-Oct-2025 21:53:15 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'm.user_id' in 'on clause' in C:\laragon\www\Kp_Kenzie\admin_messages.php:95
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\admin_messages.php(95): mysqli_query(Object(mysqli), 'SELECT m.*, u.u...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\admin_messages.php on line 95
+[22-Oct-2025 21:54:37 UTC] User ID column exists: NO
+[22-Oct-2025 21:54:37 UTC] Final query: SELECT * FROM messages 
+                              WHERE email = 'hansamumap@gmail.com' 
+                              ORDER BY created_at DESC
+[22-Oct-2025 21:54:37 UTC] Fetched 0 messages
+[22-Oct-2025 21:56:03 UTC] User ID column exists: NO
+[22-Oct-2025 21:56:03 UTC] Final query: SELECT * FROM messages 
+                              WHERE email = 'ditzzya10@gmail.com' 
+                              ORDER BY created_at DESC
+[22-Oct-2025 21:56:03 UTC] Fetched 0 messages
+[22-Oct-2025 21:56:06 UTC] User ID column exists: NO
+[22-Oct-2025 21:56:06 UTC] Final query: SELECT * FROM messages 
+                              WHERE email = 'ditzzya10@gmail.com' 
+                              ORDER BY created_at DESC
+[22-Oct-2025 21:56:06 UTC] Fetched 0 messages
+[22-Oct-2025 21:58:33 UTC] User ID column exists: NO
+[22-Oct-2025 21:58:33 UTC] Final query: SELECT * FROM messages 
+                              WHERE email = 'ditzzya10@gmail.com' 
+                              ORDER BY created_at DESC
+[22-Oct-2025 21:58:33 UTC] Fetched 1 messages
+[22-Oct-2025 22:05:36 UTC] User ID column exists: NO
+[22-Oct-2025 22:05:36 UTC] Final query: SELECT * FROM messages 
+                              WHERE email = 'ditzzya10@gmail.com' 
+                              ORDER BY created_at DESC
+[22-Oct-2025 22:05:36 UTC] Fetched 1 messages
+[22-Oct-2025 22:06:45 UTC] User ID column exists: NO
+[22-Oct-2025 22:06:45 UTC] Final query: SELECT * FROM messages 
+                              WHERE email = 'ditzzya10@gmail.com' 
+                              ORDER BY created_at DESC
+[22-Oct-2025 22:06:45 UTC] Fetched 1 messages
+[22-Oct-2025 22:06:47 UTC] User ID column exists: NO
+[22-Oct-2025 22:06:47 UTC] Final query: SELECT * FROM messages 
+                              WHERE email = 'ditzzya10@gmail.com' 
+                              ORDER BY created_at DESC
+[22-Oct-2025 22:06:47 UTC] Fetched 1 messages
+[22-Oct-2025 22:07:03 UTC] Fetching messages from database
+[22-Oct-2025 22:07:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'm.user_id' in 'on clause' in C:\laragon\www\Kp_Kenzie\admin_messages.php:100
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\admin_messages.php(100): mysqli_query(Object(mysqli), 'SELECT m.*, u.u...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\admin_messages.php on line 100
+[22-Oct-2025 22:12:12 UTC] User ID column exists: NO
+[22-Oct-2025 22:12:12 UTC] Executing query: SELECT m.*, '' as username 
+                       FROM messages m 
+                       ORDER BY 
+                         CASE m.status 
+                             WHEN 'unread' THEN 1
+                             WHEN 'read' THEN 2
+                             WHEN 'replied' THEN 3
+                         END, 
+                         m.created_at DESC
+[22-Oct-2025 22:12:12 UTC] Fetched 1 messages
+[22-Oct-2025 22:12:15 UTC] GET action: view for message ID: 1
+[22-Oct-2025 22:12:15 UTC] User ID column exists: NO
+[22-Oct-2025 22:12:15 UTC] Executing query: SELECT m.*, '' as username 
+                       FROM messages m 
+                       ORDER BY 
+                         CASE m.status 
+                             WHEN 'unread' THEN 1
+                             WHEN 'read' THEN 2
+                             WHEN 'replied' THEN 3
+                         END, 
+                         m.created_at DESC
+[22-Oct-2025 22:12:15 UTC] Fetched 1 messages
+[22-Oct-2025 22:12:21 UTC] GET action: read for message ID: 1
+[22-Oct-2025 22:12:21 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in C:\laragon\www\Kp_Kenzie\admin_messages.php:75
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\admin_messages.php(75): mysqli_query(Object(mysqli), 'UPDATE messages...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\admin_messages.php on line 75
+[22-Oct-2025 22:21:46 UTC] GET action: read for message ID: 1
+[22-Oct-2025 22:21:46 UTC] Action read completed successfully
+[22-Oct-2025 22:21:46 UTC] Executing query: SELECT m.*, '' as username 
+                       FROM messages m 
+                       ORDER BY m.created_at DESC
+[22-Oct-2025 22:21:46 UTC] Fetched 1 messages
+[22-Oct-2025 22:21:56 UTC] POST request detected
+[22-Oct-2025 22:21:56 UTC] Sending reply for message ID: 1
+[22-Oct-2025 22:21:56 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'admin_reply' in 'field list' in C:\laragon\www\Kp_Kenzie\admin_messages.php:60
+Stack trace:
+#0 C:\laragon\www\Kp_Kenzie\admin_messages.php(60): mysqli_query(Object(mysqli), 'UPDATE messages...')
+#1 {main}
+  thrown in C:\laragon\www\Kp_Kenzie\admin_messages.php on line 60
+[22-Oct-2025 22:22:19 UTC] Executing query: SELECT m.*, '' as username 
+                       FROM messages m 
+                       ORDER BY m.created_at DESC
+[22-Oct-2025 22:22:19 UTC] Fetched 1 messages
+[22-Oct-2025 22:28:27 UTC] Executing query: SELECT m.*, u.username 
+                       FROM messages m 
+                       LEFT JOIN users u ON m.user_id = u.id 
+                       ORDER BY 
+                         CASE m.status 
+                             WHEN 'unread' THEN 1
+                             WHEN 'read' THEN 2
+                             WHEN 'replied' THEN 3
+                         END, 
+                         m.created_at DESC
+[22-Oct-2025 22:28:27 UTC] Fetched 1 messages
+[22-Oct-2025 22:28:36 UTC] POST request detected
+[22-Oct-2025 22:28:36 UTC] Sending reply for message ID: 1
+[22-Oct-2025 22:28:36 UTC] Reply sent successfully
+[22-Oct-2025 22:28:36 UTC] Executing query: SELECT m.*, u.username 
+                       FROM messages m 
+                       LEFT JOIN users u ON m.user_id = u.id 
+                       ORDER BY 
+                         CASE m.status 
+                             WHEN 'unread' THEN 1
+                             WHEN 'read' THEN 2
+                             WHEN 'replied' THEN 3
+                         END, 
+                         m.created_at DESC
+[22-Oct-2025 22:28:36 UTC] Fetched 1 messages
+[22-Oct-2025 22:28:39 UTC] GET action: read for message ID: 1
+[22-Oct-2025 22:28:39 UTC] Action read completed successfully
+[22-Oct-2025 22:28:39 UTC] Executing query: SELECT m.*, u.username 
+                       FROM messages m 
+                       LEFT JOIN users u ON m.user_id = u.id 
+                       ORDER BY 
+                         CASE m.status 
+                             WHEN 'unread' THEN 1
+                             WHEN 'read' THEN 2
+                             WHEN 'replied' THEN 3
+                         END, 
+                         m.created_at DESC
+[22-Oct-2025 22:28:39 UTC] Fetched 1 messages
+[22-Oct-2025 22:28:49 UTC] GET action: view for message ID: 1
+[22-Oct-2025 22:28:49 UTC] Executing query: SELECT m.*, u.username 
+                       FROM messages m 
+                       LEFT JOIN users u ON m.user_id = u.id 
+                       ORDER BY 
+                         CASE m.status 
+                             WHEN 'unread' THEN 1
+                             WHEN 'read' THEN 2
+                             WHEN 'replied' THEN 3
+                         END, 
+                         m.created_at DESC
+[22-Oct-2025 22:28:49 UTC] Fetched 1 messages
+[22-Oct-2025 22:29:52 UTC] User ID column exists: YES
+[22-Oct-2025 22:29:52 UTC] Final query: SELECT * FROM messages 
+                              WHERE user_id = 2 OR email = 'ditzzya10@gmail.com' 
+                              ORDER BY created_at DESC
+[22-Oct-2025 22:29:52 UTC] Fetched 1 messages
+[22-Oct-2025 22:35:40 UTC] User ID column exists: YES
+[22-Oct-2025 22:35:40 UTC] Final query: SELECT * FROM messages 
+                              WHERE user_id = 2 OR email = 'ditzzya10@gmail.com' 
+                              ORDER BY created_at DESC
+[22-Oct-2025 22:35:40 UTC] Fetched 1 messages

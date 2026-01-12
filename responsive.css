@@ -1,0 +1,62 @@
+/* Enhanced Mobile Responsiveness */
+@media (max-width: 768px) {
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    
+    .nav-links {
+        flex-direction: column;
+        position: fixed;
+        top: 70px;
+        left: -100%;
+        background: #1b1b1b;
+        width: 100%;
+        height: calc(100vh - 70px);
+        transition: 0.3s;
+        z-index: 1000;
+    }
+    
+    .nav-links.active {
+        left: 0;
+    }
+    
+    .car-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .modal-content {
+        margin: 5%;
+        width: 90%;
+    }
+    
+    .admin-sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+    
+    .admin-main {
+        margin-left: 0;
+    }
+    
+    .stat-cards {
+        grid-template-columns: 1fr;
+    }
+    
+    .table-responsive {
+        overflow-x: auto;
+    }
+}
+
+/* Touch-friendly buttons */
+@media (hover: none) and (pointer: coarse) {
+    .btn, button, a {
+        min-height: 44px;
+        min-width: 44px;
+    }
+    
+    .form-input {
+        font-size: 16px; /* Prevent zoom on iOS */
+    }
+}
